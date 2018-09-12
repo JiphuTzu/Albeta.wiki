@@ -1,12 +1,17 @@
 1. 一般mac上都是自带git的，但是我们还是先运行一下git命令确保已安装。
 ```
+git
+usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]
+           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]
+……
+```
+2. 本地的git仓库和github服务器之间是通过ssh加密的。运行ssh命令确保已安装。
+```
 ssh  
 usage: ssh [-46AaCfGgKkMNnqsTtVvXxYy] [-b bind_address] [-c cipher_spec]  
          [-D [bind_address:]port] [-E log_file] [-e escape_char]   
-...... 
+……
 ```
-2. 本地的git仓库和github服务器之间是通过ssh加密的。运行ssh命令确保已安装。
-#image step_1.jpg
 3. 在~/.ssh目录中创建SSH Key 
 ```
 mkdir ~/.ssh  
